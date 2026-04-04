@@ -120,7 +120,7 @@ const config: Omit<Writable<Configuration>, "electronFuses"> & {
         },
         "lib/**",
     ],
-    extraResources: ["build/icon.*", "webapp.asar"],
+    extraResources: ["build/icon.*", "build/audio-picker.html", "build/compound/", "webapp.asar"],
     extraMetadata: {
         name: variant.name,
         productName: variant.productName,
